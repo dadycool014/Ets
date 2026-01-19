@@ -1,0 +1,15 @@
+
+services:
+###> doctrine/mongodb-odm-bundle ###
+  mongodb:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db:rw
+###< doctrine/mongodb-odm-bundle ###
+
+volumes:
+###> doctrine/mongodb-odm-bundle ###
+  mongodb_data:
+###< doctrine/mongodb-odm-bundle ###
